@@ -1,31 +1,172 @@
-export const quizzes = [
-  { id: 1, title: "Python Basics", desc: "10 Questions • 10 Mins", icon: "🐍" },
-  { id: 2, title: "Frontend - HTML, CSS, JS, React", desc: "10 Questions • 10 Mins", icon: "🌐" },
+export const topics = [
+  {
+    id: "python",
+    title: "Python Basics",
+    description: "Test your Python fundamentals",
+    icon: "🐍",
+    color: "pink",
+    duration: 60,
+    questions: [
+      {
+        question: "Which keyword is used to define a function in Python?",
+        options: ["function", "def", "fun", "define"],
+        answer: "def"
+      },
+      {
+        question: "Which data type is used to store True or False?",
+        options: ["int", "str", "bool", "float"],
+        answer: "bool"
+      },
+      {
+        question: "What is the output of print(2 ** 3)?",
+        options: ["6", "8", "9", "5"],
+        answer: "8"
+      },
+      {
+        question: "Which symbol is used for comments in Python?",
+        options: ["//", "/*", "#", "<!--"],
+        answer: "#"
+      },
+      {
+        question: "Which collection stores key-value pairs?",
+        options: ["List", "Tuple", "Set", "Dictionary"],
+        answer: "Dictionary"
+      }
+    ]
+  },
+  {
+    id: "frontend",
+    title: "Frontend Development",
+    description: "HTML, CSS, JavaScript and React",
+    icon: "💻",
+    color: "purple",
+    duration: 60,
+    questions: [
+      {
+        question: "What does HTML stand for?",
+        options: [
+          "Hyper Text Markup Language",
+          "High Text Machine Language",
+          "Hyperlinks Text Management Language",
+          "Home Tool Markup Language"
+        ],
+        answer: "Hyper Text Markup Language"
+      },
+      {
+        question: "Which CSS property changes text color?",
+        options: ["font-style", "color", "background", "text-size"],
+        answer: "color"
+      },
+      {
+        question: "Which keyword declares a block-scoped variable in JavaScript?",
+        options: ["var", "let", "define", "dim"],
+        answer: "let"
+      },
+      {
+        question: "React is mainly used to build what?",
+        options: ["Databases", "User interfaces", "Operating systems", "Servers"],
+        answer: "User interfaces"
+      },
+      {
+        question: "Which hook is used to manage state in React?",
+        options: ["useEffect", "useState", "useRoute", "usePage"],
+        answer: "useState"
+      }
+    ]
+  },
+  {
+    id: "aptitude",
+    title: "Aptitude",
+    description: "Challenge your logical thinking",
+    icon: "🧠",
+    color: "blue",
+    duration: 60,
+    questions: [
+      {
+        question: "What is 25% of 200?",
+        options: ["25", "40", "50", "75"],
+        answer: "50"
+      },
+      {
+        question: "Find the next number: 2, 4, 8, 16, __",
+        options: ["20", "24", "30", "32"],
+        answer: "32"
+      },
+      {
+        question: "A train travels 60 km in 1 hour. What is its speed?",
+        options: ["30 km/h", "40 km/h", "60 km/h", "90 km/h"],
+        answer: "60 km/h"
+      },
+      {
+        question: "What is the average of 10, 20 and 30?",
+        options: ["15", "20", "25", "30"],
+        answer: "20"
+      },
+      {
+        question: "If 5 pens cost ₹50, what is the cost of 1 pen?",
+        options: ["₹5", "₹10", "₹15", "₹20"],
+        answer: "₹10"
+      }
+    ]
+  },
+  {
+    id: "softskills",
+    title: "Soft Skills",
+    description: "Communication and workplace skills",
+    icon: "🤝",
+    color: "orange",
+    duration: 60,
+    questions: [
+      {
+        question: "Which is the most important part of active listening?",
+        options: [
+          "Interrupting",
+          "Paying attention",
+          "Changing the topic",
+          "Looking away"
+        ],
+        answer: "Paying attention"
+      },
+      {
+        question: "What is constructive feedback intended to do?",
+        options: [
+          "Discourage people",
+          "Blame others",
+          "Help improve performance",
+          "Create conflict"
+        ],
+        answer: "Help improve performance"
+      },
+      {
+        question: "Which is an example of good teamwork?",
+        options: [
+          "Ignoring others",
+          "Sharing responsibilities",
+          "Taking all credit",
+          "Avoiding communication"
+        ],
+        answer: "Sharing responsibilities"
+      },
+      {
+        question: "What should you do during a disagreement?",
+        options: [
+          "Stay calm and listen",
+          "Shout loudly",
+          "Ignore everyone",
+          "Leave immediately"
+        ],
+        answer: "Stay calm and listen"
+      },
+      {
+        question: "Which skill helps manage deadlines?",
+        options: [
+          "Time management",
+          "Guessing",
+          "Multitasking without planning",
+          "Procrastination"
+        ],
+        answer: "Time management"
+      }
+    ]
+  }
 ];
-
-export const questions = {
-  1: [
-    { q: "What is Python?", options: ["A snake only", "A programming language", "A web browser", "A game"], answer: 1 },
-    { q: "Which symbol is used for comments in Python?", options: ["//", "/* */", "#", "<!-- -->"], answer: 2 },
-    { q: "How to print Hello in Python?", options: ["echo Hello", "print('Hello')", "console.log('Hello')", "printf('Hello')"], answer: 1 },
-    { q: "Which is correct to create a variable in Python?", options: ["int x = 5", "x = 5", "var x = 5", "let x = 5"], answer: 1 },
-    { q: "What is the output of print(2 + 3)?", options: ["23", "5", "2+3", "Error"], answer: 1 },
-    { q: "Which data type stores True / False?", options: ["int", "str", "bool", "float"], answer: 2 },
-    { q: "Which keyword is used to define a function in Python?", options: ["function", "def", "func", "define"], answer: 1 },
-    { q: "What does len('Python') return?", options: ["5", "6", "7", "Error"], answer: 1 },
-    { q: "Which loop runs while condition is True?", options: ["for loop", "while loop", "do loop", "if loop"], answer: 1 },
-    { q: "What is the file extension of Python?", options: [".java", ".py", ".html", ".c"], answer: 1 },
-  ],
-  2: [
-    { q: "What does HTML stand for?", options: ["Hyper Text Markup Language", "High Text Machine Language", "Hyper Tabular Markup Language", "Home Tool Markup Language"], answer: 0 },
-    { q: "Which tag is used for largest heading in HTML?", options: ["<h6>", "<head>", "<h1>", "<heading>"], answer: 2 },
-    { q: "Which language is used to style a webpage?", options: ["HTML", "CSS", "Python", "SQL"], answer: 1 },
-    { q: "Which CSS property changes text color?", options: ["font-size", "background", "color", "text-style"], answer: 2 },
-    { q: "Which tag is used to create a link in HTML?", options: ["<link>", "<a>", "<href>", "<url>"], answer: 1 },
-    { q: "What does JS stand for?", options: ["Java Style", "JavaScript", "Just Script", "Java System"], answer: 1 },
-    { q: "How to write Hello in console in JavaScript?", options: ["print('Hello')", "console.log('Hello')", "echo Hello", "printf('Hello')"], answer: 1 },
-    { q: "In React, what is JSX?", options: ["JavaScript XML - HTML inside JS", "Java Syntax Extension", "JSON XML", "JavaScript Xerox"], answer: 0 },
-    { q: "Which hook is used for state in React?", options: ["useEffect", "useState", "useRef", "useContext"], answer: 1 },
-    { q: "Which command creates a new React Vite app?", options: ["npx create-react-app", "npm create vite@latest", "npm install react", "npm start react"], answer: 1 },
-  ]
-};
